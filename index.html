@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="contenedor-header">
+            <nav class="navegacion-principal">
+                <h1>Tienda de Alejandro.dev</h1>
+                <div class="carrito">
+                    🛒 Carrito
+                    <span id="badge">0</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="cards">
+        <div class="card">
+            <div class="card-body">
+                <img src="img/tablet.png" alt="Tablet">
+                <h5 data-nombre="nombre">Tablet</h5>
+                <h6 data-precio="precio">700000</h6>
+                <button class="btn-agregar" data-nombre="Tablet" data-precio="700000">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-body">
+                <img src="img/telefono.png" alt="Teléfono">
+                <h5 data-nombre="nombre">Teléfono</h5>
+                <h6 data-precio="precio">1000000</h6>
+                
+                <button class="btn-agregar" data-nombre="Teléfono" data-precio="1000000">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-body">
+                <img src="img/televisor.png" alt="Televisor">
+                <h5 data-nombre="nombre">Televisor</h5>
+                <h6 data-precio="precio">1500000</h6>
+                <button class="btn-agregar" data-nombre="Televisor"
+                            data-precio="1500000">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-body">
+                <img src="img/computador.png" alt="Computador">
+                <h5 data-nombre="nombre">Computador</h5>
+                <h6 data-precio="precio">2500000</h6>
+                <button class="btn-agregar" data-nombre="Computador"
+                            data-precio="2500000">Agregar al Carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="contenedor-carrito">
+        <ul id="lista-carrito" class="articulo-grupo">
+            <li id="msg-vacio" class="articulo-grupo-lista">
+                El carrito está vacío.
+            </li>
+            
+            
+        </ul>
+
+        <h4>Total: <span id="total">$0</span></h4>
+        <button id="btn-vaciar">Limpiar carrito</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
